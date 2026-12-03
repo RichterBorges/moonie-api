@@ -41,7 +41,7 @@ Nos mods gerados, a bridge já oferece um subconjunto de interações de jogador
 
 Cobertura funcional estimada:
 
-`█░░░░░░░░░░░░░░░░░░░`
+<table width="100%" border="0" cellpadding="0" cellspacing="0" role="img" aria-label="Estimated progress: 5 percent"><tbody><tr><td width="5%" bgcolor="#8957E5">&nbsp;</td><td width="95%" bgcolor="#30363D">&nbsp;</td></tr></tbody></table>
 
 A barra representa uma estimativa de escopo, não uma medida de cobertura de testes ou de esforço. O Fabric API reúne muitos módulos; a Moonie hoje oferece apenas bindings iniciais para alguns deles.
 

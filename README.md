@@ -85,8 +85,8 @@ Quem cria mods escreve somente Lua. O Fabric exige um entrypoint Java; o gerador
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/Rick-HD/fabric-lua-mods.git
-cd fabric-lua-mods
+git clone https://github.com/RichterBorges/moonie-api.git
+cd moonie-api
 
 # 2. Instale as dependências do projeto
 npm run setup

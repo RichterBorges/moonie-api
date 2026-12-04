@@ -41,14 +41,14 @@ Nos mods gerados, a bridge já oferece um subconjunto de interações de jogador
 
 Progresso funcional estimado:
 
-<p align="center"><img src="https://img.shields.io/badge/Progresso-5%25%20%5B%E2%96%88%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%5D-30363D?style=for-the-badge&labelColor=8957E5" alt="Progresso estimado: 5%"></p>
+<p align="center"><img src="https://img.shields.io/badge/Progresso-6%25%20%5B%E2%96%88%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%5D-30363D?style=for-the-badge&labelColor=8957E5" alt="Progresso estimado: 6%"></p>
 
 A barra representa uma estimativa de escopo, não uma medida de cobertura de testes ou de esforço. O Fabric API reúne muitos módulos; a Moonie hoje oferece apenas bindings iniciais para alguns deles.
 
 ### Já existe
 
 - Bridge que carrega scripts Lua como recursos de um mod Fabric gerado.
-- Bindings básicos de jogador, mundo, itens, comandos, timers e eventos de gameplay.
+- Bindings básicos de jogador, mundo, itens, comandos, timers e eventos de gameplay, incluindo leitura e alteração de propriedades de estados de bloco; também permite consultar e remover entidades por dimensão carregada, consultar blocos e criar entidades em dimensões selecionadas.
 - `moonie.storage` com persistência NBT isolada por mod e mundo.
 - API básica de teclado e HUD no cliente.
 - Compilação e smoke tests em servidores dedicados Minecraft 1.20.4 e 1.21.1.
